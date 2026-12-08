@@ -237,6 +237,10 @@ func (MockMQTTClient) AddRoute(string, pahoMqtt.MessageHandler) {
 	panic("function not expected to be invoked")
 }
 
+func (MockMQTTClient) DeleteRoute(string) {
+	panic("function not expected to be invoked")
+}
+
 func (MockMQTTClient) OptionsReader() pahoMqtt.ClientOptionsReader {
 	return pahoMqtt.NewClient(pahoMqtt.NewClientOptions()).OptionsReader()
 
